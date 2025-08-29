@@ -1,0 +1,49 @@
+.sus{
+  background-color: antiquewhite;
+}
+
+.flash-overlay {
+  pointer-events: none;
+  border-radius: 1rem;
+  box-shadow: 0 0 32px 8px #00eaff88, 0 0 64px 16px #00c3ff44;
+}
+
+.custom-req-btn {
+  position: relative;
+  overflow: hidden;
+  background: #ffe066;
+  color: #222;
+  border: none;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  transition: color 0.3s;
+  height: 2.5rem;
+}
+
+.custom-req-btn .fill-bg {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+  background: #198659;
+  z-index: 1;
+  transition: width 0.5s cubic-bezier(.4,0,.2,1);
+  width: 0%;
+  border-radius: 0.5rem;
+}
+
+.custom-req-btn:active .btn-text,
+.custom-req-btn:focus .btn-text {
+  color: #fff;
+}
+
+.custom-req-btn .btn-text {
+  position: relative;
+  z-index: 2;
+  transition: color 0.3s;
+}
+
+.custom-req-btn[style*="width: 100%"] .btn-text,
+.custom-req-btn .fill-bg[style*="width: 100%"] ~ .btn-text {
+  color: #fff !important;
+}
